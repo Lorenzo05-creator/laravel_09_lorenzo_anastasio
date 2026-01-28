@@ -62,7 +62,7 @@
 
     <footer class="py-5 border-top mt-5 bg-white">
         <div class="container text-center">
-            <p class="text-muted mb-0 fw-medium">© 2026 Progetto Laravel Elite. Design by Gemini.</p>
+            <p class="text-muted mb-0 fw-medium">© 2026 Progetto Laravel Elite.</p>
         </div>
     </footer>
 
